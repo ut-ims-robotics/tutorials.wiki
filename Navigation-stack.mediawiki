@@ -15,7 +15,7 @@ LIST OF PACKAGES:
 # Robot State Publisher must be running and most importantly, there must be a TF of base_link
 # Robot has to subscribe to Twist messages under the name of /cmd_vel and has to publish /odom (youbot ROS driver has it covered)
 
-'''1) Run LIDAR (preferably on Youbot) See [https://github.com/ut-ims-robotics/tutorials/wiki/Hokuyo-LIDAR Hokuyo LIDAR] section'''
+'''1) Run LIDAR (preferably on Youbot) See [https://github.com/ut-ims-robotics/tutorials/wiki/Hokuyo-LIDAR Hokuyo LIDAR] tutorial'''
  $ roslaunch youbot_navigation_common base_front_hokuyo_node.launch
 
 '''2) Run youbot driver'''
