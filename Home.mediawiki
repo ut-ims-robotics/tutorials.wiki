@@ -1,4 +1,12 @@
-Welcome to the IMS Robotics tutorials wiki!
+Welcome to the IMS Robotics tutorials wiki! If you want to contribute or modify anything, you are most welcome! BUT, in that case please read also the [https://github.com/ut-ims-robotics/tutorials/wiki#conventions Conventions].
+<br></br>
+'''But most importantly:'''
+* Always contribute to the tutorial if you can and you see a need for it
+* If you have tested some tutorial on a different platform / operating system, please mark it down in the tutorials info section
+* If you spot a scripting error or anything unusual in that matter, write it down in the [https://github.com/ut-ims-robotics/tutorials/wiki#remarks Remarks] section
+Cheers!
+<br></br>
+<br></br>
 = Tutorials =
 * [[Navigation stack|Navigation stack]]
 * [[Hokuyo LIDAR|Hokuyo LIDAR]]
@@ -8,6 +16,7 @@ Welcome to the IMS Robotics tutorials wiki!
 <br></br>
 # Each tutorial should have its '''own sub-page'''
 # If you want to modify an existing tutorial, it would be polite if you '''consult with the author of the tutorial''' first. You can see who has initiated and edited the page in pages revision history
+# Try to '''use the MediaWiki or Markdown scripting''' language when editing
 <br></br>
 '''Here is a non ideal example of a tutorial that follows the suggested conventions: [[Navigation stack|EXAMPLE]]'''
 
@@ -19,4 +28,9 @@ If you want to add a new tutorial, then just:
 * Type the name of the tutorial in following format <pre>[[name of the tutorial|name of the tutorial]]</pre>This creates a blank page that you can start editing
 * Save the page and click on the newly created (should be in red text) link and start editing.
 = Remarks =
-EDITING
+== MediaWiki issues ==
+MediaWiki scripting is full of bugs, so if you copy something from a normal wiki page and paste it in this editor, you might not get the same result.
+<br> </br>
+* 06.03.2017: Blank "newlines" only appear by including <nowiki> <br> </br> </nowiki> tags
+* 06.03.2017: Having "space" before a line of text renders you a grey background like it supposed to do, but all formating within that line is gone
+* 06.03.2017: Table Of Contents (TOC) is generated automatically, but sometimes if you have less than 4 headings, the TOC will not appear
