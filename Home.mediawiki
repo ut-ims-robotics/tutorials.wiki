@@ -35,7 +35,7 @@ If you want to add a new tutorial, then just:
 * Save the page and click on the newly created (should be in red text) link and start editing.
 = Remarks =
 == MediaWiki issues ==
-MediaWiki scripting is full of bugs, so if you copy something from a normal wiki page and paste it in this editor, you might not get the same result.
+MediaWiki scripting is full of bugs and [https://help.github.com/articles/supported-mediawiki-formats/ restrictions], so if you copy something from a normal wiki page and paste it in this editor, you might not get the same result.
 <br> </br>
 * 06.03.2017: Blank "newlines" only appear by including <nowiki> <br> </br> </nowiki> tags
 * 06.03.2017: Having "space" before a line of text renders you a grey background like it supposed to do, but all formating within that line is gone
