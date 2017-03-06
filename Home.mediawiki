@@ -9,8 +9,7 @@ You are very welcome to add and modify tutorials and in fact, it should be even 
 But in order to keep things clear, some conventions should be established and this wiki has the following ones:
 
 # Each tutorial should have its '''own sub-page'''
-# Each tutorial should '''include a name and/or e-mail of the author''' of the tutorial because of the following point
-# If you want to modify an existing tutorial, it would be polite if you '''consult with the author of the tutorial''' first
+# If you want to modify an existing tutorial, it would be polite if you '''consult with the author of the tutorial''' first. You can see who has initiated and edited the page in pages revision history
 
 '''Here is an example of a tutorial that follows the suggested conventions: [[Navigation stack|EXAMPLE]]'''
 
