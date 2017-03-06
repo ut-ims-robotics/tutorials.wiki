@@ -26,5 +26,5 @@ But in order to keep things clear, some conventions should be established and th
 
 If you want to add a new tutorial, then just:
 * add a link under the [Tutorials and guides](https://github.com/ut-ims-robotics/tutorials/wiki#tutorials) section, starting by clicking "edit" in the top-right corner of this wiki page.
-* bla 
+* Type the name of the tutorial in following format `[[name of the tutorial|name of the tutorial]]`. This creates a blank page that you can start editing
 
