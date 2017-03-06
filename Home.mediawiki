@@ -1,4 +1,5 @@
-Welcome to the IMS Robotics tutorials wiki! If you want to contribute or modify anything, you are most welcome! BUT, in that case please read also the [https://github.com/ut-ims-robotics/tutorials/wiki#conventions Conventions].
+Welcome to the IMS Robotics tutorials wiki! <br></br>
+If you want to contribute or modify anything, you are most welcome! BUT, in that case please read also the [https://github.com/ut-ims-robotics/tutorials/wiki#conventions Conventions].
 <br></br>
 '''But most importantly:'''
 * Always contribute to the tutorial if you can and you see a need for it
