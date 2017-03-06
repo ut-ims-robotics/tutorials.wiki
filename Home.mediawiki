@@ -1,4 +1,7 @@
 Welcome to the IMS Robotics tutorials wiki!
+
+# [Tutorials]()
+
 == Tutorials ==
 * [[Navigation stack|Navigation stack]]
 * [[Hokuyo LIDAR|Hokuyo LIDAR]]
