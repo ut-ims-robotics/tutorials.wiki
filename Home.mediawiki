@@ -8,7 +8,7 @@ If you want to contribute or modify anything, you are most welcome! BUT, in that
 '''And most importantly:'''
 * Always contribute to the tutorial if you can and you see a need for it
 * If you have tested some tutorial on a different platform / operating system, please mark it down in the tutorial's info section
-* If you spot a scripting error or anything unusual in that matter, write it down in the [https://github.com/ut-ims-robotics/tutorials/wiki#remarks Remarks] section
+* If you spot a scripting bug or anything unusual in that matter, write it down in the [https://github.com/ut-ims-robotics/tutorials/wiki#remarks Remarks] section
 Cheers!
 <br></br>
 <br></br>
