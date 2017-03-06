@@ -11,10 +11,12 @@
 # Robot State Publisher must be running and most importantly, there must be a TF of base_link
 # Robot has to subscribe to Twist messages under the name of /cmd_vel and has to publish /odom (youbot ROS driver has it covered)
 
- 1) Run LIDAR (preferably on Youbot) See [Hokuyo LIDAR |Hokuyo LIDAR] section
- $ roslaunch youbot_navigation_common base_front_hokuyo_node.launch
  
- '''2) Run youbot driver'''
+ 
+1) Run LIDAR (preferably on Youbot) See [Hokuyo LIDAR |Hokuyo LIDAR] section
+$ roslaunch youbot_navigation_common base_front_hokuyo_node.launch
+ 
+2) Run youbot driver
  $ roslaunch youbot_driver_ros_interface youbot_driver.launch
  - Make sure, that Robot State Publisher is started. When running in parallel with moveit, moveit might have its own robot state publisher running.
 
