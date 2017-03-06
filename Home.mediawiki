@@ -1,9 +1,4 @@
-= Welcome to the IMS Robotics tutorials wiki! =
-
-* Jump to:  [Tutorials and guides](https://github.com/ut-ims-robotics/tutorials/wiki#tutorials)
-* Jump to: [Conventions](https://github.com/ut-ims-robotics/tutorials/wiki#conventions)
-* Jump to: [[https://github.com/ut-ims-robotics/tutorials/wiki#conventions|Adding a new tutorial]]
-
+Welcome to the IMS Robotics tutorials wiki!
 == Tutorials ==
 * [[Navigation stack|Navigation stack]]
 * [[Hokuyo LIDAR|Hokuyo LIDAR]]
