@@ -1,6 +1,4 @@
-Welcome to the IMS Robotics tutorials wiki!
-
-# [Tutorials](https://github.com/ut-ims-robotics/tutorials/wiki#tutorials)
+= Welcome to the IMS Robotics tutorials wiki! =
 
 == Tutorials ==
 * [[Navigation stack|Navigation stack]]
