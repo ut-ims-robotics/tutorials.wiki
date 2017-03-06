@@ -1,7 +1,11 @@
-Welcome to the IMS Robotics tutorials wiki! <br></br>
+'''Welcome to the IMS Robotics tutorials wiki page! Here you can find tutorials for the packages and setups that:
+* are not under IMS Robotics development,
+* have poor or unfit original documentation,
+* are still used again and again and again'''
 If you want to contribute or modify anything, you are most welcome! BUT, in that case please read also the [https://github.com/ut-ims-robotics/tutorials/wiki#conventions Conventions].
 <br></br>
-'''But most importantly:'''
+<br></br>
+'''And most importantly:'''
 * Always contribute to the tutorial if you can and you see a need for it
 * If you have tested some tutorial on a different platform / operating system, please mark it down in the tutorial's info section
 * If you spot a scripting error or anything unusual in that matter, write it down in the [https://github.com/ut-ims-robotics/tutorials/wiki#remarks Remarks] section
@@ -15,6 +19,7 @@ Cheers!
 = Conventions =
 <div align="justify">You are very welcome to add and modify tutorials and in fact, it should be even compulsory. Even if the thing you did was "nothing special," it can still save someone else’s  time and frustration, because most likely there will be others who want to do just the same thing. And that "someone else" can easily be You in the near future. But in order to keep things clear, some conventions should be established and this wiki has the following ones:</div>
 <br></br>
+# If the original documentation is well written, do not bother to write a tutorial about it
 # Each tutorial should have its '''own sub-page'''
 # If you want to modify an existing tutorial, it would be polite if you '''consult with the author of the tutorial''' first. You can see who has initiated and edited the page in pages revision history
 # Try to '''use the MediaWiki or Markdown scripting''' language when editing
