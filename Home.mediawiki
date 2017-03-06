@@ -1,6 +1,6 @@
 '''Welcome to the IMS Robotics tutorials wiki page! Here you can find tutorials for the packages and setups that:
 * are not under IMS Robotics development,
-* have poor or unfit original documentation,
+* have poor, unfit or scattered original documentation,
 * are still used again and again and again'''
 If you want to contribute or modify anything, you are most welcome! BUT, in that case please read also the [https://github.com/ut-ims-robotics/tutorials/wiki#conventions Conventions].
 <br></br>
