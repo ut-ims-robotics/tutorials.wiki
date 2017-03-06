@@ -1,4 +1,4 @@
-Welcome to the IMS Robotics tutorials wiki!
+<div align="justify">Welcome to the IMS Robotics tutorials wiki!
 = Tutorials =
 * [[Navigation stack|Navigation stack]]
 * [[Hokuyo LIDAR|Hokuyo LIDAR]]
@@ -22,3 +22,4 @@ If you want to add a new tutorial, then just:
 * Type the name of the tutorial in following format <pre>[[name of the tutorial|name of the tutorial]]</pre>This creates a blank page that you can start editing
 * Save the page and click on the newly created (should be in red text) link and start editing.
 = . =
+</div>
