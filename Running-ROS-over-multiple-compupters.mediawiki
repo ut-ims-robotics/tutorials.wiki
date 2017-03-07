@@ -1,0 +1,27 @@
+Although there are good tutorials like:
+* http://wiki.ros.org/ROS/NetworkSetup
+* http://wiki.ros.org/ROS/Tutorials/MultipleMachines
+there still might be some confusions. 
+
+So I will give an example on setting up Youbot. In this example, Youbot is the slave and your arbitrary computer is the master.
+
+BROKEN AND EDITING
+
+'''Steps for preparing remote master'''
+ 1) Start roscore:'''
+ $ roscore
+ 
+ '''2) Launch movegroup.''' presuming that it has been configured. I am using [https://github.com/svenschneider/youbot-manipulation this]:
+ $ roslaunch youbot_moveit move_group.launch
+
+'''Steps for preparing youbot'''
+ '''1) Specify ROS master URI:'''
+ $ export ROS_MASTER_URI=http://mastersIpAddress:11311
+ NB: the ROS_MASTER_URI environment variable is limited to current terminal 
+ 
+ '''2) Modify "/etc/hosts" file in order to resolve masters name to IP:'''
+ Open "/etc/hosts", add new line containing "mastersIpAddress    mastersName" 
+ Find out masters name: $ hostname (in masters terminal ofc)
+ 
+ '''3) Launch youbot driver:'''
+ $ roslaunch youbot_driver_ros_interface youbot_driver.launch
