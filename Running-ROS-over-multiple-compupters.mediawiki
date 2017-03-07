@@ -10,4 +10,5 @@ BROKEN AND EDITING
 * setting ROS_IP
 * setting ROS_MASTER_URI
 * modifying /etc/hosts
+* creating a master setup file 
 * testing with talker/listener
