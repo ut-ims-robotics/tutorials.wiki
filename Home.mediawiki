@@ -23,6 +23,7 @@ Cheers!
 # Each tutorial should have its '''own sub-page'''
 # If you want to modify an existing tutorial, it would be polite if you '''consult with the author of the tutorial''' first. You can see who has initiated and edited the page in pages revision history
 # Try to '''use the MediaWiki or Markdown scripting''' language when editing
+# When writing a tutorial, try to be specific. Write down the ROS distro and specific hardware (e.g. youbot, RealSense R200, etc.) if that applies.
 <br></br>
 '''Here is a non ideal example of a tutorial that follows the suggested conventions: [[Navigation stack|EXAMPLE]]'''
 
