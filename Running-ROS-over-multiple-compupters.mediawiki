@@ -3,7 +3,29 @@ Although there are good tutorials like:
 * http://wiki.ros.org/ROS/Tutorials/MultipleMachines
 there still might be some confusions. 
 
-Example case. 3 computers
+----
+== Example case ==
+Say we have 3 computers '''connected to the same network''' which for the sake of the example is "11.22.33.0" with network mask of "255.255.255.0". And the hostnames and IP addresses are:
+<br></br>
+{| class="wikitable" style="text-align: center; width: 200px; height: 200px;"
+|+ Example setup in 11.22.33.0/255.255.255.0 network
+|-
+! hostname
+! comp1
+! comp2
+! comp3
+|-
+! IP
+| 11.22.33.1 || 11.22.33.2 || 11.22.33.3
+|}
+
+=== Configuring the ROS master ===
+There should be 1 master/1 ROS core for handling the system. In this example, lets say that '''comp1''' is the master.
+There is actually nothing much to do other than just run '''roscore''':
+ comp1:$ roscore
+
+=== Configuring the slaves ===
+In the case of slave machines, these need to know the masters IP address. Additionally, ROS is not that smart, meaning that you have to tell the ROS running on the slave machine it's own IP address. That's probably because a computer usually has multiple network interfaces and ROS is not sure about which one is used to communicate with the master. 
 
 BROKEN AND EDITING
 
@@ -12,3 +34,5 @@ BROKEN AND EDITING
 * modifying /etc/hosts
 * creating a master setup file 
 * testing with talker/listener
+
+
