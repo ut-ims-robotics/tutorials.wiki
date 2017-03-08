@@ -26,8 +26,38 @@ There is actually nothing much to do other than just run '''roscore''':
 
 === Configuring the slaves ===
 In the case of slave machines, these need to know the masters IP address. Additionally, ROS is not that smart, meaning that you have to tell the ROS running on the slave machine it's own IP address. That's probably because a computer usually has multiple network interfaces and ROS is not sure about which one is used to communicate with the master. SO:
-1)  
+<br></br>
+'''1)  Specify ROS master IP address:'''
+ - for comp2:
+ comp2:$ export ROS_MASTER_URI=http://11.22.33.1:11311
 
+ - for comp3:
+ comp3:$ export ROS_MASTER_URI=http://11.22.33.1:11311
+
+<br></br>
+'''2)  Specify slave machine's own IP:'''
+ for comp2:
+ comp2:$ export ROS_IP=11.22.33.2
+
+ - for comp3:
+ comp3:$ export export ROS_IP=11.22.33.3
+
+<br></br>
+'''3) Modify "/etc/hosts" file in order to resolve masters name to IP'''
+ 
+ - for comp2:
+ comp2:$ sudo gedit /etc/hosts
+ 
+ - add the following line to "hosts" in the format of "mastersIpAddress    mastersName":
+ 11.22.33.1    comp1
+ 
+ - save and close the file
+
+ - for comp3:
+ SAME STEPS AS FOR comp2
+
+=== Testing the connection with ROS ===
+Now everything should be set up but its good to test if it's actually working - Is ROS happy or not.
 === Creating a master config file ===
 BROKEN AND EDITING
 
