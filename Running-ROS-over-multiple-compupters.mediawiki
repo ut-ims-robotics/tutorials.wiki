@@ -4,7 +4,7 @@ Although there are good tutorials like:
 there still might be some confusions. 
 
 ----
-== Example case ==
+= Example case =
 Say we have 3 computers '''connected to the same network''' which for the sake of the example is "11.22.33.0" with network mask of "255.255.255.0". And the hostnames and IP addresses are:
 <br></br>
 {| class="wikitable" style="text-align: center; width: 200px; height: 200px;"
@@ -19,12 +19,12 @@ Say we have 3 computers '''connected to the same network''' which for the sake o
 | 11.22.33.1 || 11.22.33.2 || 11.22.33.3
 |}
 
-=== Configuring the ROS master ===
+== Configuring the ROS master ==
 There should be 1 master/1 ROS core for handling the system. In this example, lets say that '''comp1''' is the master.
 There is actually nothing much to do other than just run '''roscore''':
  comp1:$ roscore
 
-=== Configuring the slaves ===
+== Configuring the slaves ==
 In the case of slave machines, these need to know the masters IP address. Additionally, ROS is not that smart, meaning that you have to tell the ROS running on the slave machine it's own IP address. That's probably because a computer usually has multiple network interfaces and ROS is not sure about which one is used to communicate with the master. SO:
 <br></br>
 '''1)  Specify ROS master IP address:'''
@@ -56,9 +56,9 @@ In the case of slave machines, these need to know the masters IP address. Additi
  - for comp3:
  SAME STEPS AS FOR comp2
 
-=== Testing the connection with ROS ===
+== Testing the connection with ROS ==
 Now everything should be set up but its good to test if it's actually working - Is ROS happy or not.
-=== Creating a master config file ===
+== Creating a master config file ==
 BROKEN AND EDITING
 
 * setting ROS_IP
