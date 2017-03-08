@@ -25,8 +25,10 @@ There is actually nothing much to do other than just run '''roscore''':
  comp1:$ roscore
 
 === Configuring the slaves ===
-In the case of slave machines, these need to know the masters IP address. Additionally, ROS is not that smart, meaning that you have to tell the ROS running on the slave machine it's own IP address. That's probably because a computer usually has multiple network interfaces and ROS is not sure about which one is used to communicate with the master. 
+In the case of slave machines, these need to know the masters IP address. Additionally, ROS is not that smart, meaning that you have to tell the ROS running on the slave machine it's own IP address. That's probably because a computer usually has multiple network interfaces and ROS is not sure about which one is used to communicate with the master. SO:
+1)  
 
+=== Creating a master config file ===
 BROKEN AND EDITING
 
 * setting ROS_IP
