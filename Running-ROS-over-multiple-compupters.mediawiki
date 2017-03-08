@@ -5,7 +5,7 @@ there still might be some confusions.
 
 ----
 = Example case =
-Say we have 3 computers '''connected to the same network''' which for the sake of the example is "11.22.33.0" with network mask of "255.255.255.0". And the hostnames and IP addresses are:
+Say we have 3 computers '''connected to the same network''' which for the sake of the example is "11.22.33.0" with network mask of "255.255.255.0". And the hostnames and IP addresses of the 3 computers are:
 <br></br>
 {| class="wikitable" style="text-align: center; width: 200px; height: 200px;"
 |+ Example setup in 11.22.33.0/255.255.255.0 network
