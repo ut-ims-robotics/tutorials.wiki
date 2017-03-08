@@ -69,7 +69,31 @@ Now everything should be set up but its good to test if it's actually working - 
 
  - for comp3:
  SAME STEPS AS FOR comp2
+
 == Creating a master config file ==
+It might be a bit annoying to always set the slave up. For that you can create a text file which includes all these commands. So in that case you can just '''source''' that file and things would be set up.
+
+So for '''comp2'''
+
+'''1) Create a text file however and where-ever you like, so in this example:
+ 
+ comp2:$ cd ~
+ comp2:~$ mkdir ROS_master_config
+ comp2:~$ cd ROS_master_config
+ comp2:~/ROS_master_config$ nano comp1_as_master
+
+Now you have created and opened a new file called "comp1_as_master". Insert the commands that you need:
+ 
+ export ROS_MASTER_URI=http://11.22.33.1:11311
+ export ROS_IP=11.22.33.2
+ source ~/catkin/devel/setup.bash
+
+You don't need to source the setup.bash but it has to be done somewhere
+ 
+ - save and close the file
+
+'''2) Source the file. Keep your current location in mind, so if you are in home folder, then'''
+ comp2:~$ source ROS_master_config/comp1_as_master
 
 = Troubleshooting =
 * Have you '''sourced the workspace'''?
