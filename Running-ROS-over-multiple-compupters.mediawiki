@@ -57,14 +57,19 @@ In the case of slave machines, these need to know the masters IP address. Additi
  SAME STEPS AS FOR comp2
 
 == Testing the connection with ROS ==
-Now everything should be set up but its good to test if it's actually working - Is ROS happy or not.
-== Creating a master config file ==
-BROKEN AND EDITING
+Now everything should be set up but its good to test if it's actually working - Is ROS happy or not? For that you can use an example ROS nodes from '''rospy_tutorials''' package. If a particular machine does not have this package yet, then:
+- install the tutorials package, don't forget to change the distro
+$ sudo apt-get install ros-<distro>-ros-tutorials
 
-* setting ROS_IP
-* setting ROS_MASTER_URI
-* modifying /etc/hosts
-* creating a master setup file 
-* testing with talker/listener
+'''1) Run talker.py node on the master machine and leave it running'''
+ comp1:$ rosrun rospy_tutorials talker.py
+
+'''2) Run listener.py node on the slaves computer and see if it receives the "hello" message:
+ comp2:$ rosrun rospy_tutorials listener.py
+
+ - for comp3:
+ SAME STEPS AS FOR comp2
+== Creating a master config file ==
+
 
 
