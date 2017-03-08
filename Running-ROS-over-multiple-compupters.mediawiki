@@ -25,7 +25,7 @@ There is actually nothing much to do other than just run '''roscore''':
  comp1:$ roscore
 
 == Configuring the slaves ==
-In the case of slave machines, these need to know the masters IP address. Additionally, ROS is not that smart, meaning that you have to tell the ROS running on the slave machine it's own IP address. That's probably because a computer usually has multiple network interfaces and ROS is not sure about which one is used to communicate with the master. SO:
+In the case of slave machines, these need to know the master's IP address. Additionally, ROS is not that smart, meaning that you have to tell the ROS running on the slave machine it's own IP address. That's probably because a computer usually has multiple network interfaces and ROS is not sure about which one is used to communicate with the master. SO:
 <br></br>
 '''1)  Specify ROS master IP address:'''
  - for comp2:
@@ -43,7 +43,7 @@ In the case of slave machines, these need to know the masters IP address. Additi
  comp3:$ export export ROS_IP=11.22.33.3
 
 <br></br>
-'''3) Modify "/etc/hosts" file in order to resolve masters name to IP'''
+'''3) Modify "/etc/hosts" file in order to resolve master's name to IP'''
  
  - for comp2:
  comp2:$ sudo gedit /etc/hosts
