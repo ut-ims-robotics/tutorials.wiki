@@ -33,6 +33,7 @@ In the case of slave machines, these need to know the master's IP address. Addit
 
  - for comp3:
  comp3:$ export ROS_MASTER_URI=http://11.22.33.1:11311
+'''11311''' is the default port of the master. If for some reason it differs from the default value, use the different value accordingly. You can see the port nr. if you run '''roscore''' on the master machine.
 
 <br></br>
 '''2)  Specify slave machine's own IP:'''
