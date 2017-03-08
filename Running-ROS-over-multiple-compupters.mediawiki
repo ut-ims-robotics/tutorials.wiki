@@ -99,5 +99,5 @@ You don't need to source the setup.bash but it has to be done somewhere
 * Have you '''sourced the workspace'''?
 * Are the machines in the '''same network/subnetwork'''?
 * Can the machines '''ping''' each other?
-* Do you have a '''correct hostname in /etc/hosts file?'''? writing "$ hosts" in the terminal will show you the actual hostname.
+* Do you have a '''correct hostname in /etc/hosts file'''? writing "$ hosts" in the terminal will show you the actual hostname.
 
