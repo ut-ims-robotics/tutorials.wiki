@@ -87,7 +87,7 @@ Now you have created and opened a new file called "comp1_as_master". Insert the 
  #!/usr/bin/env bash
  export ROS_MASTER_URI=http://11.22.33.1:11311
  export ROS_IP=11.22.33.2
- source ~/catkin/devel/setup.bash
+ source ~/catkin_ws/devel/setup.bash
 
 You don't need to source the setup.bash but it has to be done somewhere
  
