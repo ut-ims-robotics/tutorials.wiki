@@ -1,7 +1,7 @@
 Although there are good tutorials like:
 * http://wiki.ros.org/ROS/NetworkSetup
 * http://wiki.ros.org/ROS/Tutorials/MultipleMachines
-there still might be some confusions. 
+there still might be some confusion. 
 
 ----
 = Example case =
@@ -21,7 +21,7 @@ Say we have 3 computers '''connected to the same network''' which for the sake o
 
 == Configuring the ROS master ==
 There should be 1 master/1 ROS core for handling the system. In this example, lets say that '''comp1''' is the master.
-There is actually nothing much to do other than just run '''roscore''':
+There is actually nothing much to do other than to just run '''roscore''':
  comp1:$ roscore
 
 == Configuring the slaves ==
