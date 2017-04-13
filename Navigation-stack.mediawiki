@@ -74,3 +74,6 @@ LIST OF PACKAGES:
 
 == Remarks ==
 * Default local planner configurations in [https://github.com/youbot/youbot_navigation youbot_navigation] leads youbot to generate very rough and creepy (very uncomfortable to be around) trajectories
+
+= Youbot navigation simulation =
+Described in the readme of this package: https://github.com/ut-ims-robotics/youbot/tree/sandbox/youbot_simpack
