@@ -41,7 +41,7 @@ In the case of slave machines, these need to know the master's IP address. Addit
  comp2:$ export ROS_IP=11.22.33.2
 
  - for comp3:
- comp3:$ export export ROS_IP=11.22.33.3
+ comp3:$ export ROS_IP=11.22.33.3
 
 <br></br>
 '''3) Modify "/etc/hosts" file in order to resolve master's name to IP'''
