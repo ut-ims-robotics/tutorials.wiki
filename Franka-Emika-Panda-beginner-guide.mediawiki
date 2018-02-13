@@ -3,7 +3,9 @@ This guide is oriented towards Ubuntu operating system. The Panda robot has a pr
 = The first steps =
 # Read the [[good-to-know|good-to-know]] section.
 # If you want to control the robot with your own PC, then you probably need to install a real-time kernel if you don't have one yet. Follow the [[step-by-step installation guide | http://support.franka.de/docs/installation.html#setting-up-the-real-time-kernel]] and pay attention to every detail. By the time of writing this tutorial, the RT kernel did not support NVIDIA graphics drivers, use [[X.Org Nouveau if possible|http://i58.tinypic.com/fwso75.jpg]].
-# If you want to access the internet while working with the robot, then read the '[[Internet access vs. the robot]]' section and find a hardware configuration that is closest to your set-up.
+# If you want to access the internet while working with the robot, then read the '[[Internet access vs. the robot]]' section and find a suitable hardware configuration that is closest to your set-up.
+# Follow the [[]] section to start the robot
+# For any further details refer to the user manual, [[official support|http://support.franka.de/docs/]] or bother the people sitting next to you.
 
 = good-to-know =
 * Panda comprises two main units: the arm itself and its controller/power supply. Both have an ethernet port but under normal circumstances, the user PC is connected to the controller not the arm. The arm manages its own local network with DHCP (accessed via ethernet port x5), which means that if you connect your laptop to it, the laptop receives an IP address and you can connect to the arm via internet browser (search/type robot.franka.de and you’re done, the server inside the arm can resolve the name)
@@ -24,11 +26,31 @@ It's not the best idea to connect robots to a public network, hence they are mai
 Only the first option is discussed in this guide. The following subsections provide guidelines for common PC network adapter configurations. 
 
 == Segregating internet and robot traffic ==
-In case you have a wireless + wired PC network adapter configuration (a typical laptop), then the operating system usually automatically prefers the wired connection for internet traffic. You have to specify which connection is being used for local (robot) traffic (meaning that other connections are used for accessing the internet). For that, open the 
+In case you have a wireless + wired PC network adapter configuration (a typical laptop), then the operating system usually automatically prefers the wired connection for internet traffic. You have to specify which connection is being used for local (robot) traffic (meaning that other connections are used for accessing the internet). For that:
 
-[[File:example.jpg|caption]]
+# '''Open the network manager''' <br></br> [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/franka_panda/step_1.png|100px]]
+# '''Select the 'Wired' network and click 'Options' ''' <br></br> [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/franka_panda/step_2.bmp|100px]]
+# '''Select the 'IPv4 Settings' tab and click on 'Routes'''' <br></br> [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/franka_panda/step_3.bmp|100px]]
+# '''In the routes window, select the 'Use this connection only for resources on its network' box''' <br></br> [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/franka_panda/step_4.bmp|100px]]
 
-= Starting the robot =
+= Starting/stopping the robot =
+Please refer to the user manual if you need more information the about start/stop sequences. The manual can be accessed via robot's web interface and there is also a printed copy somewhere near the robot.
+
+== Starting the robot ==
+
+# Flip the switch behind the arm controller unit (FCI) to enabled state.
+# The robot starts blinking yellow, which indicates that its initializing. This process takes up to few minutes. The robot shows continuous yellow light after it has initialized.
+# Open an internet browser and type the static IP address of the FCI (written on the FCI) into the search bar, this opens up the robot's control interface. A login is required. Use the user account written on the FCI.
+# Make sure that the end-effector of the robot is configured properly, i.e., check if robot knows that the end-effector is attached/de-attached or a custom end-effector is used. For that select 'Settings' in the upper right corner of the web interface and go to 'End-Effector' tab. Check the configurations, modify if necessary and after any modifications click 'Apply'.
+# Open the mechanical locks of the robot. For that select 'Desk' from the top-right menu and click 'Open' in the bottom-right corner of the 'Desk' (the lock control might be hidden by default, just click the little triangle).
+# Release the software-stop button (connected to the port 'x4' of the arm) if you want to command the robot. Otherwise it's a good safety measure to keep the software-stop at a closed state if you are not working with the robot for a while.
+
+== Stopping the robot ==
+
+# Close the mechanical locks of the robot. In order to avoid any damages caused by slight movements during locking process, make sure that the tip of the robot's end-effector is at least 20 cm above the workspace before closing the locks. 
+# Go to the web interface of the robot and select 'Shutdown' from the top-right menu.
+# It will take few minutes for the controller to shut the robot down. You can hear the fans of the FCI stopping and a message is printed in the web interface after a successful shut-down.
+# Flip the switch behind the FCI to disabled state.
 
 = Controlling the robot via ROS =
-Again, the manufacturers guidelines ([[a|http://support.franka.de/docs/installation.html#installing-from-the-ros-repositories]], [[b|http://support.franka.de/docs/installation.html#building-from-source]]) are comprehensive but make sure you read all the hints and notes. 
+The manufacturers guidelines ([[a|http://support.franka.de/docs/installation.html#installing-from-the-ros-repositories]], [[b|http://support.franka.de/docs/installation.html#building-from-source]]) are comprehensive but make sure you read all the hints and notes. 
