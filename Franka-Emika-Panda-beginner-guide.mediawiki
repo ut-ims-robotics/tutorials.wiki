@@ -1,0 +1,34 @@
+This guide is oriented towards Ubuntu operating system. The Panda robot has a pretty comprehensive [[documentation|http://support.franka.de/docs/]] but there are still few things that are worth mentioning.
+
+= The first steps =
+# Read the [[good-to-know|good-to-know]] section.
+# If you want to control the robot with your own PC, then you probably need to install a real-time kernel if you don't have one yet. Follow the [[step-by-step installation guide | http://support.franka.de/docs/installation.html#setting-up-the-real-time-kernel]] and pay attention to every detail. By the time of writing this tutorial, the RT kernel did not support NVIDIA graphics drivers, use [[X.Org Nouveau if possible|http://i58.tinypic.com/fwso75.jpg]].
+# If you want to access the internet while working with the robot, then read the '[[Internet access vs. the robot]]' section and find a hardware configuration that is closest to your set-up.
+
+= good-to-know =
+* Panda comprises two main units: the arm itself and its controller/power supply. Both have an ethernet port but under normal circumstances, the user PC is connected to the controller not the arm. The arm manages its own local network with DHCP (accessed via ethernet port x5), which means that if you connect your laptop to it, the laptop receives an IP address and you can connect to the arm via internet browser (search/type robot.franka.de and you’re done, the server inside the arm can resolve the name)
+<div align="center">PC &rarr; Arm</div>
+::The controller box on the other hand is a regular client and it is not connected to the same network where the arm is. Instead it has its own way for communicating with the arm. Hence if you connect the controller to an external router, you can send commands to the arm through the controller box (and access the web interface with the IP of the controller, robot.franka.de name resolution does not work in this case).
+<div align="center">PC &rarr; '''Router''' &larr; Controller &larr; Arm</div>
+
+* Panda has loads of requirements regarding network latency ([[a|http://support.franka.de/docs/requirements.html#minimum-system-and-network-requirements]], [[b|http://support.franka.de/docs/troubleshooting.html#network-bandwidth-delay-and-jitter-test]]). So make sure that the following equipment supports gigabit ethernet speeds:
+** '''Router/Switch'''
+** '''Network adapter'''
+** '''Ethernet cable''' - The cable might have been built improperly, which means that the data might be transferred through incorrect cable pairs and as a result the network adapters might negotiate the connection speed to a lower standard.
+
+= Internet access vs. the robot =
+It's not the best idea to connect robots to a public network, hence they are maintained in a private network. This in turn sets some restrictions to how one could work with a robot and access the internet at the same time on the same PC. It's a pretty reasonable assumption that most computers do not have more than one ethernet port, hence the options for solving this problem:
+# Direct all robot related traffic through ethernet connection and internet through a wireless connection.
+# Configure the routers routing tables to provide internet access only to certain ethernet ports and to wireless network.
+
+Only the first option is discussed in this guide. The following subsections provide guidelines for common PC network adapter configurations. 
+
+== Segregating internet and robot traffic ==
+In case you have a wireless + wired PC network adapter configuration (a typical laptop), then the operating system usually automatically prefers the wired connection for internet traffic. You have to specify which connection is being used for local (robot) traffic (meaning that other connections are used for accessing the internet). For that, open the 
+
+[[File:example.jpg|caption]]
+
+= Starting the robot =
+
+= Controlling the robot via ROS =
+Again, the manufacturers guidelines ([[a|http://support.franka.de/docs/installation.html#installing-from-the-ros-repositories]], [[b|http://support.franka.de/docs/installation.html#building-from-source]]) are comprehensive but make sure you read all the hints and notes. 
