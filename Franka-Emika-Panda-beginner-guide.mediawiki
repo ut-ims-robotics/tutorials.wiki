@@ -1,9 +1,9 @@
 This guide is oriented towards Ubuntu operating system. The Panda robot has a pretty comprehensive [[documentation|http://support.franka.de/docs/]] but there are still few things that are worth mentioning.
 
 = The first steps =
-# Read the [[good-to-know|good-to-know]] section.
+# Read the [[good-to-know|https://github.com/ut-ims-robotics/tutorials/wiki/Franka-Emika-Panda-beginner-guide#good-to-know]] section.
 # If you want to control the robot with your own PC, then you probably need to install a real-time kernel if you don't have one yet. Follow the [[step-by-step installation guide | http://support.franka.de/docs/installation.html#setting-up-the-real-time-kernel]] and pay attention to every detail. By the time of writing this tutorial, the RT kernel did not support NVIDIA graphics drivers, use [[X.Org Nouveau if possible|http://i58.tinypic.com/fwso75.jpg]].
-# If you want to access the internet while working with the robot, then read the '[[Internet access vs. the robot]]' section and find a suitable hardware configuration that is closest to your set-up.
+# If you want to access the internet while working with the robot, then read the '[[Internet access vs. the robot | https://github.com/ut-ims-robotics/tutorials/wiki/Franka-Emika-Panda-beginner-guide#internet-access-vs-the-robot]]' section and find a suitable hardware configuration that is closest to your set-up.
 # Follow the [[]] section to start the robot
 # For any further details refer to the user manual, [[official support|http://support.franka.de/docs/]] or bother the people sitting next to you.
 
@@ -21,7 +21,7 @@ This guide is oriented towards Ubuntu operating system. The Panda robot has a pr
 = Internet access vs. the robot =
 It's not the best idea to connect robots to a public network, hence they are maintained in a private network. This in turn sets some restrictions to how one could work with a robot and access the internet at the same time on the same PC. It's a pretty reasonable assumption that most computers do not have more than one ethernet port, hence the options for solving this problem:
 # Direct all robot related traffic through ethernet connection and internet through a wireless connection.
-# Configure the routers routing tables to provide internet access only to certain ethernet ports and to wireless network.
+# Configure the router's routing tables to provide internet access only to certain ethernet ports and to wireless network.
 
 Only the first option is discussed in this guide. The following subsections provide guidelines for common PC network adapter configurations. 
 
