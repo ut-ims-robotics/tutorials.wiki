@@ -17,20 +17,20 @@ Basic familiarity with '''git''' is assumed. Git is a great tool and it's surely
 
 After you have created your repository, you need to set up a rule that forbids automatic merging with the master branch. For that:
 
-<br></br>
-'''1) Click the setting tab''' 
-----
+'''1) Click the setting tab'''
+<br></br><br></br>
 [[ https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/settings.png | width = 650px ]]
+----
 
-<br></br>
 '''2) Under Branches tab, click Add Rule'''
-----
+<br></br><br></br>
 [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/add_rule.png | width=650px]]
-
-<br></br>
-'''3) Set up the rule as shown in the following image'''
 ----
+
+'''3) Set up the rule as shown in the following image'''
+<br></br><br></br>
 [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/rule_setup.png | width=650px]]
+----
 
 = Setting up a development branch =
 '''NB!''' For the sake of clarity, follow the following branch naming convention: 
