@@ -49,8 +49,10 @@ git checkout -b <yourname-devel>
 git push --set-upstream origin <yourname-devel>
 ```
 
-= Creating a pull request & assigning reviewers=
-So you have been developing some code that you would now like to merge with the '''master''' branch (even if you dont't want to, remember the 2000-lines-of-code argument made before + the reason why we are reviewing code in the firs place). For that:
+= Pull request & Reviewers =
+So you have been developing some code that you would now like to merge with the '''master''' branch (even if you dont't want to, remember the 2000-lines-of-code argument made before + the reason why we are reviewing code in the first place). For that:
+
+== Creating a pull request ==
 # Make sure that you have pushed all the changes in your local system to remote branch.
 # Open the repo in github web GUI and navigate to your yourname-devel branch
 # Click on the "Compare & pull request" button as shown in the following image
@@ -59,7 +61,40 @@ So you have been developing some code that you would now like to merge with the 
 == Assigning reviewers ==
 Once you submitted the pull request, you will see something as shown in the image below. Click on the '''Reviewers''' button and choose the reviewers. 
 
-'''NB!''' For now let the first reviewer 1 of your supervisors and the supervisor will assign the second reviewer
+'''NB!''' For now let the first reviewer be one of your supervisors and the supervisor will assign the second reviewer
 [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/add_reviewers.png | width=650px]]
 
-= Reviewing guideline =
+= Conventions & Reviewing =
+At first this might look like we're splitting hairs over here, but it's way more clear to review and manage the code if some coding and naming convention is established. Here is the following for IMS Robotics:
+
+== Coding conventions ==
+* [http://wiki.ros.org/ROS/Patterns/Conventions ROS package, msg, srv, etc. naming conventions]
+* [http://wiki.ros.org/CppStyleGuide ROS C++ conventions] - make sure you pay attention to:
+** [http://wiki.ros.org/CppStyleGuide#Naming Paragraph 4]
+** Everything else is a bonus but not a strict requirement
+* [http://wiki.ros.org/PyStyleGuide ROS python conventions]
+
+== Reviewing guideline ==
+If you were chosen to be a reviewer, you will get a notification via email or github. The notification should take you to the pull request conversation page, which looks like the image below. Click on '''Add your review''' button.
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/add_review.png | width=650px]]
+----
+
+Now you can either review the whole thing or address specific lines of code directly: <br></br>
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/review_line.png | width=650px]]
+----
+
+For example consider this comment: <br></br>
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/review_add_comment.png | width=650px]]
+----
+
+After you have added relevant comments, click on '''Review changes''' button <br></br>
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/review_changes.png | width=650px]]
+----
+
+Then write a general description and click on '''Request changes''' if some changes were required <br></br>
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/review_submit.png | width=650px]]
+----
+
+<br></br>
+And now essentially you are done. The author will address the comments and the conversation continues until all comments are resolved.
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/review_approve.png | width=650px]]
