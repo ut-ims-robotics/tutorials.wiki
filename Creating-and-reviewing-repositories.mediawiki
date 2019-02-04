@@ -1,0 +1,65 @@
+It is the convention of IMS Robotics lab to review code. This gives the code some quality control and also provides additional experiences to the ones that are reviewing the code. 
+
+So if you're creating a repository for your work, any changes that you merge with the '''master''' branch has to undergo a review process before the changes are accepted. You can develop and push your code to your '''development''' branch without any review requirements, but it is reasonable to merge with the master branch every once in a while - you wouldn't want to review 2000+ lines of code in a single review, would you?
+
+__TOC__
+
+= Prerequisites =
+Basic familiarity with '''git''' is assumed. Git is a great tool and it's surely not made to torture you, instead it's an inseparable tool when working/sharing/versioning/reviewing code. Hence make sure you know about: 
+* git clone
+* git status
+* git add
+* git commit
+* git push
+* know about branches and merging
+
+= Setting up a repository =
+
+After you have created your repository, you need to set up a rule that forbids automatic merging with the master branch. For that:
+
+<br></br>
+'''1) Click the setting tab''' 
+----
+[[ https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/settings.png | width = 650px ]]
+
+<br></br>
+'''2) Under Branches tab, click Add Rule'''
+----
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/add_rule.png | width=650px]]
+
+<br></br>
+'''3) Set up the rule as shown in the following image'''
+----
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/rule_setup.png | width=650px]]
+
+= Setting up a development branch =
+'''NB!''' For the sake of clarity, follow the following branch naming convention: 
+* '''yourname-devel'''
+As mentioned before, you should develop your code under a development branch. You can create a new branch via Github web GUI and then directly clone from the newly created branch:
+```bash
+git clone -b <yourname-devel> <link-to-the-repo>
+```
+or you can create a branch via commandline and push the branch to upstream:
+```bash
+git clone <link-to-the-repo>
+cd <name-of-the-repo>
+
+# Create new branch and push it to the upstream
+git checkout -b <yourname-devel>
+git push --set-upstream origin <yourname-devel>
+```
+
+= Creating a pull request & assigning reviewers=
+So you have been developing some code that you would now like to merge with the '''master''' branch (even if you dont't want to, remember the 2000-lines-of-code argument made before + the reason why we are reviewing code in the firs place). For that:
+# Make sure that you have pushed all the changes in your local system to remote branch.
+# Open the repo in github web GUI and navigate to your yourname-devel branch
+# Click on the "Compare & pull request" button as shown in the following image
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/pull_request.png | width=650px]]
+
+== Assigning reviewers ==
+Once you submitted the pull request, you will see something as shown in the image below. Click on the '''Reviewers''' button and choose the reviewers. 
+
+'''NB!''' For now let the first reviewer 1 of your supervisors and the supervisor will assign the second reviewer
+[[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/add_reviewers.png | width=650px]]
+
+= Reviewing guideline =
