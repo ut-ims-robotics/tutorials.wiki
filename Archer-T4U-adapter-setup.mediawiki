@@ -1,0 +1,13 @@
+# Download the [https://www.tp-link.com/uk/download/Archer-T4U.html#Driver linux driver] (v3)
+# Unpack the driver
+#
+```bash
+ cd path/to/driver/
+
+ # Compile the driver. nproc tells how many threads can be used for compilation
+ make all -j$(nproc)
+
+ # Install the driver 
+ sudo make install
+```
+'''Done'''
