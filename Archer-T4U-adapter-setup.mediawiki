@@ -1,3 +1,8 @@
+TESTED ON KERNEL VERSION: 
+* 4.14.19
+* 4.15.0
+
+== Installation ==
 # Download the [https://www.tp-link.com/uk/download/Archer-T4U.html#Driver linux driver] (v3)
 # Unpack the driver
 #
