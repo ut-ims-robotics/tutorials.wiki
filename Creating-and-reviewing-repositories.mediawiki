@@ -13,8 +13,16 @@ Basic familiarity with '''git''' is assumed. Git is a great tool and it's surely
 * git push
 * know about branches and merging
 
-= Setting up a repository =
+= Creating and setting up a repository =
+== Naming ==
+The name of your repository should reflect the state of the project you are developing. Here's the repository naming convention:
+* '''yourname_development''':
+**If you are developing something that you think is not a concrete package yet (maybe its a bunch of launch files that speed up your work), then use this naming convention.
+* '''codename_of_the_project''':
+**If your project has a specific codename, say it's a collection of ROS packages that contain driver code for a specific robot "xyz", then the name of the repository should be something along the lines of "xyz_ros_driver".
+**If you are developing, for instance, one ROS package with a name of "example_package", then this name can be the name of your repository.
 
+== Reviewing setup ==
 After you have created your repository, you need to set up a rule that forbids automatic merging with the master branch. For that:
 
 '''1) Click the setting tab'''
@@ -32,7 +40,7 @@ After you have created your repository, you need to set up a rule that forbids a
 [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/rule_setup.png | width=650px]]
 ----
 
-= Setting up a development branch =
+== Setting up a development branch ==
 '''NB!''' For the sake of clarity, follow the following branch naming convention: 
 * '''yourname-devel'''
 As mentioned before, you should develop your code under a development branch. You can create a new branch via Github web GUI and then directly clone from the newly created branch:
