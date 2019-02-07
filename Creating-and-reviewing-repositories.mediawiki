@@ -14,11 +14,11 @@ Basic familiarity with '''git''' is assumed. Git is a great tool and it's surely
 The name of your repository should reflect the state of the project you are developing. Here's the repository naming convention:
 * '''yourname_otherinitials_sandbox''': 
 **'''NB!''' These repos should be created in https://github.com/ut-ims-robotics-sandbox
-**If you are developing something that you think is not a concrete package yet (maybe its a bunch of launch files that speed up your work), then use this naming convention. So for example "John Huckleberry Smith" should name the repository "john_hs_sandbox".
+**If you are developing something that you think is not a concrete package yet (maybe its a bunch of launch files that speed up your work), then use this naming convention. So for example ''"John Huckleberry Smith"'' should name the repository ''"john_hs_sandbox"''.
 * '''codename_of_the_project''':
 **'''NB!''' These repos should be created in https://github.com/ut-ims-robotics
-**If your project has a specific codename, say it's a collection of ROS packages that contain driver code for a specific robot "xyz", then the name of the repository should be something along the lines of "xyz_ros_driver".
-**If you are developing, for instance, one ROS package with a name of "example_package", then this name can be the name of your repository.
+**If your project has a specific codename, say it's a collection of ROS packages that contain driver code for a specific robot ''"xyz"'', then the name of the repository should be something along the lines of ''"xyz_ros_driver"''.
+**If you are developing, for instance, one ROS package with a name of ''"example_package"'', then this name can be the name of your repository.
 
 == Reviewing setup ==
 '''NB! Reviewing setup is not required for sandbox repositories, but feel free to have your code reviewed if you wish.'''
