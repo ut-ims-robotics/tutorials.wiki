@@ -1,3 +1,7 @@
+This guideline contains instructions and conventions for creating and managing repositories in IMS Robotics git organization.
+* If you are just starting to learn ROS and robotics in general, then only pay attention to [https://github.com/ut-ims-robotics/tutorials/wiki/Creating-and-reviewing-repositories#Naming__Location Naming & Location] section.
+* If you are just looking for coding conventions in IMS Robotics, then skip to [https://github.com/ut-ims-robotics/tutorials/wiki/Creating-and-reviewing-repositories#Conventions__Reviewing Conventions & Reviewing]
+
 __TOC__
 
 = Prerequisites =
