@@ -90,6 +90,11 @@ At first this might look like we're splitting hairs over here, but it's way more
 ** Everything else is a bonus but not a strict requirement
 * [http://wiki.ros.org/PyStyleGuide ROS python conventions]
 
+=== IDEs & code formatting ===
+Integrated development environments (IDE), such as [https://code.visualstudio.com/ Visual Studio Code], [https://www.eclipse.org Eclipse], [http://wiki.ros.org/IDEs etc.], help to drastically speed up code development. It's not up to us to force a specific IDE or even force people to use IDEs in general, but keep in mind, that many IDEs support automated code formatting. Of course, there are also non IDE specific tools out there. Here are some that you can apply:
+* [https://github.com/davetcoleman/roscpp_code_format ROS C++ Code Format]
+* [http://wiki.ros.org/roslint Code format and error checking for ROS]
+
 == Reviewing guideline ==
 If you were chosen to be a reviewer, you will get a notification via email or github. The notification should take you to the pull request conversation page, which looks like the image below. Click on '''Add your review''' button.
 [[https://github.com/ut-ims-robotics/tutorials/blob/master/images/create_review_repo_tutorial/add_review.png | width=650px]]
