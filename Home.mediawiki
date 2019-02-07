@@ -45,4 +45,3 @@ MediaWiki scripting is full of bugs and [https://help.github.com/articles/suppor
 <br> </br>
 * 06.03.2017: Blank "newlines" only appear by including <nowiki> <br> </br> </nowiki> tags
 * 06.03.2017: Having "space" before a line of text renders you a grey background like it supposed to do, but all formating within that line is gone
-* 06.03.2017: Table Of Contents (TOC) is generated automatically, but sometimes if you have less than 4 headings, the TOC will not appear
