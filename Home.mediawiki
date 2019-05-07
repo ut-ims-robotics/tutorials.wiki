@@ -20,6 +20,7 @@ Cheers!
 * [[Franka Emika Panda beginner guide|Franka Emika Panda beginner guide]]
 * [[GUIs in ROS via Qt|GUIs in ROS via Qt]]
 * [[Archer T4U adapter setup|Archer T4U adapter setup]]
+* [[Setting up KUKA youBot's onboard computer|Setting up KUKA youBot's onboard computer]]
 
 = Conventions =
 <div align="justify">You are very welcome to add and modify tutorials and in fact, it should be even compulsory. Even if the thing you did was "nothing special," it can still save someone else’s  time and frustration, because most likely there will be others who want to do just the same thing. And that "someone else" can easily be You in the near future. But in order to keep things clear, some conventions should be established and this wiki has the following ones:</div>
