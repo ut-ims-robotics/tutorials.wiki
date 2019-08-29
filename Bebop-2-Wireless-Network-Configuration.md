@@ -11,7 +11,7 @@ of these procedures is to allow the Bebop's IP to be reassigned and then connect
 # Procedure:
 The out of the box firmware blocks certain networking capabilities that are standard in most Linux
 distributions. The author believes this is due to Parrot's SkyController, and the fact that these tools would
-allow the user to replicate the functionality of the SkyController without buying it. To fix this issue, you can follow a comprehensive guide at this [link](https://github.com/tnaegeli/multiple_bebops) or you can also follow the steps below for a quick configuration.
+allow the user to replicate the functionality of the SkyController without buying it. To fix this issue, you either follow a comprehensive guide at this [link](https://github.com/tnaegeli/multiple_bebops) or follow the steps below for a quick configuration.
 
 1. Connect to the Bebop drone over usb using the android debug tool. Therefore, wait until the
 drone booted and connect the drone to your computer and press the on/off button 4 times. To see
