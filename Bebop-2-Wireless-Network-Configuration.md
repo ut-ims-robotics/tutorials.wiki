@@ -23,7 +23,7 @@ called: usb0.
 >> adb connect 192.168.43.1:9050
 4. Make the partionion writable:
 >> adb shell mount –o remount,rw /
-5. Clone the multiple-drone repository to your host computer:
+5. Clone the multiple_bebops repository to your host computer:
 >> git clone https://github.com/tnaegeli/multiple_bebops.git
 6. Modify the shortpress_3.sh file in the cloned repository folder and change the values for SSID, Password, and IP according to your settings.
 7. Before replacing the new files with the current files in the Bebop, you need to backup the 'longpress_0.sh' and 'shotpress_3.sh' files. So, use the command below to switch to the Bebop shell:
