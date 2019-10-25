@@ -16,3 +16,6 @@ TESTED ON KERNEL VERSION:
  sudo make install
 ```
 '''Done'''
+
+== Installation Issues ==
+* The folder where the files are compressed to might have a <code>whitespace</code> character in it and <code>make</code> does not like it. Remove the <code>whitespace</code> and the installation should be good.
